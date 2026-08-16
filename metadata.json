@@ -1,0 +1,6 @@
+{
+  "name": "Pashupatinath Jewellers",
+  "description": "Official website for Pashupatinath Jewellers - Gold & Silver Jewellery in Bardaghat-4, Nawalparasi, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
